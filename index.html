@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food Orderr</title>
+
+  <!-- Framework7 -->
+  <link rel="stylesheet" href="css/framework7.bundle.min.css" />
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div id="app">
+
+    <!-- ✅ SIDEBAR / PANEL IZQUIERDO -->
+    <div class="panel panel-left panel-cover food-sidebar">
+      <div class="page-content">
+
+        <div class="profile-card">
+          <img class="avatar" src="img/face.png" alt="User">
+          <div class="profile-text">
+            <div class="profile-name">Lissa Garcia_32111449</div>
+            <div class="profile-mail">Lissa.Garcia@gmail.com</div>
+          </div>
+        </div>
+
+        <div class="list links-list sidebar-list">
+          <ul>
+            <li>
+              <a href="/index/" >
+                <div class="item-media"><i class="material-icons">home</i></div>
+                <div class="item-inner"><div class="item-title">Home</div></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="/Categorias/" >
+                <div class="item-media"><i class="material-icons">view_list</i></div>
+                <div class="item-inner"><div class="item-title">Categories</div></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="/favorites/" >
+                <div class="item-media"><i class="material-icons">favorite</i></div>
+                <div class="item-inner"><div class="item-title">Favorites</div></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="/orders/" >
+                <div class="item-media"><i class="material-icons">shopping_bag</i></div>
+                <div class="item-inner"><div class="item-title">My Orders</div></div>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ✅ VIEW PRINCIPAL -->
+    <div class="view view-main view-init">
+
+      <div class="page with-toolbar" data-name="home">
+
+        <!-- NAVBAR -->
+        <div class="navbar food-navbar">
+          <div class="navbar-bg"></div>
+          <div class="navbar-inner">
+            <div class="left">
+              <a class="link panel-open" data-panel="left" href="#">
+                <i class="material-icons">menu</i>
+              </a>
+            </div>
+            <div class="title">Food Orderr</div>
+            <div class="right">
+              <a class="link" href="#"><i class="material-icons">person</i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="page-content food-content">
+
+          <!-- Popular Item -->
+          <div class="section-head">
+            <div class="section-title">Popular Item</div>
+            <a class="see-all" href="#">See all</a>
+          </div>
+
+          <div class="grid-2">
+            <div class="card food-card">
+              <div class="card-content card-content-padding">
+                <div class="food-img-wrap">
+                  <img src="img/burger.jpg" alt="Beef Burger">
+                </div>
+                <div class="food-name">Beef Burger</div>
+                <div class="food-sub">Cheesy Mozzarella</div>
+
+                <div class="food-bottom">
+                  <div class="food-price">$7.90</div>
+                  <a class="button button-small button-outline add-btn" href="#">
+                    <i class="material-icons">add</i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card food-card">
+              <div class="card-content card-content-padding">
+                <div class="food-img-wrap">
+                  <img src="img/descarga (5).jpg" alt="Big Mac">
+                </div>
+                <div class="food-name">Big Mac</div>
+                <div class="food-sub">Cheesy Mozzarella</div>
+
+                <div class="food-bottom">
+                  <div class="food-price">$7.90</div>
+                  <a class="button button-small button-outline add-btn" href="#">
+                    <i class="material-icons">add</i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Promo Banner -->
+          <div class="promo">
+            <div class="promo-left">
+              <div class="promo-title">Free Pizza</div>
+              <div class="promo-sub">1 + 1 = 1</div>
+              <a href="#" class="button promo-btn">Order Now</a>
+            </div>
+            <div class="promo-right">
+              <img src="img/pizza.png" alt="Pizza">
+            </div>
+          </div>
+
+          <!-- Recommend (Swiper) -->
+          <div class="section-head">
+            <div class="section-title">Recommend Item</div>
+            <a class="see-all" href="#">See all</a>
+          </div>
+
+          <div class="swiper recommend-swiper">
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide">
+                <div class="card recommend-card">
+                  <div class="card-content card-content-padding recommend-row">
+                    <img class="rec-img" src="img/cake.jpg" alt="Apple Pie">
+                    <div class="rec-mid">
+                      <div class="rec-name">Cake</div>
+                      <div class="rec-sub">Dessert</div>
+                    </div>
+                    <div class="rec-right">
+                      <div class="rec-price">$4.70</div>
+                      <a class="button button-small button-outline add-btn" href="#">
+                        <i class="material-icons">add</i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card recommend-card">
+                  <div class="card-content card-content-padding recommend-row">
+                    <img class="rec-img" src="img/donuts.jpg" alt="Donut">
+                    <div class="rec-mid">
+                      <div class="rec-name">Donut</div>
+                      <div class="rec-sub">Dessert</div>
+                    </div>
+                    <div class="rec-right">
+                      <div class="rec-price">$3.20</div>
+                      <a class="button button-small button-outline add-btn" href="#">
+                        <i class="material-icons">add</i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card recommend-card">
+                  <div class="card-content card-content-padding recommend-row">
+                    <img class="rec-img" src="img/mochis.jpg" alt="Cake">
+                    <div class="rec-mid">
+                      <div class="rec-name">Mochis</div>
+                      <div class="rec-sub">Dessert</div>
+                    </div>
+                    <div class="rec-right">
+                      <div class="rec-price">$5.10</div>
+                      <a class="button button-small button-outline add-btn" href="#">
+                        <i class="material-icons">add</i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div style="height:14px;"></div>
+        </div>
+
+        <!-- TOOLBAR -->
+        <div class="toolbar toolbar-bottom food-toolbar">
+          <div class="toolbar-inner">
+            <a href="/index/" class="link"><i class="material-icons">home</i></a>
+            <a href="/Categorias/" class="link"><i class="material-icons">local_offer</i></a>
+            <a href="/orders/" class="link"><i class="material-icons">shopping_bag</i></a>
+            <a href="/notif/" class="link"><i class="material-icons">notifications</i></a>
+            <a href="/profile/" class="link"><i class="material-icons">person</i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/framework7.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
